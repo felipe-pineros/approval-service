@@ -11,6 +11,12 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+<<<<<<< HEAD
     "express": "^5.2.1"
+=======
+    "express": "^5.2.1",
+    "node-fetch": "^2.7.0",
+    "pg": "^8.20.0"
+>>>>>>> 8e5fecc777d24f3a410c5195d38f68ef99b56fd3
   }
 }
